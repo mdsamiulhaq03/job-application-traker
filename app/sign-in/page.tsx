@@ -6,21 +6,8 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { Eye, EyeOff, Mail, Lock, ArrowRight } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
-import { cn } from "@/lib/utils";
 import { authClient } from "@/lib/auth/authClient";
-
-function Input({ className, type, ...props }: React.ComponentProps<"input">) {
-  return (
-    <input
-      type={type}
-      className={cn(
-        "w-full h-12 px-3 pl-11 pr-11 rounded-lg bg-white/5 border border-white/10 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20 transition",
-        className,
-      )}
-      {...props}
-    />
-  );
-}
+import { AuthInput as Input } from "@/components/ui/auth-input";
 
 export default function Login() {
   const router = useRouter();
@@ -122,7 +109,7 @@ export default function Login() {
             </button>
           </div>
 
-          <div className="flex items-center justify-between text-sm text-white/60">
+          <div className="flex items-center text-sm text-white/60">
             <label className="flex items-center gap-2 cursor-pointer">
               <input
                 type="checkbox"
@@ -132,10 +119,6 @@ export default function Login() {
               />
               Remember me
             </label>
-
-            <Link href="/forgot-password" className="hover:text-white">
-              Forgot password?
-            </Link>
           </div>
 
           {error && (

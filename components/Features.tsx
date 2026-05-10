@@ -2,7 +2,7 @@ import { ClipboardList, LayoutDashboard, Bell } from "lucide-react";
 
 export default function Example() {
   return (
-    <section className="w-full py-20 mt-20 border-t border-white/10 text-white">
+    <section id="features" className="w-full py-20 mt-20 border-t border-white/10 text-white">
       {/* Header */}
       <div className="text-center max-w-2xl mx-auto mb-12">
         <h1 className="text-3xl font-semibold text-white">Powerful Features</h1>

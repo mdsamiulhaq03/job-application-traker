@@ -7,8 +7,7 @@ import { cn } from "@/lib/utils";
 
 const menuItems = [
   { name: "Home", href: "/" },
-  { name: "Features", href: "#link" },
-  { name: "About", href: "#link" },
+  { name: "Features", href: "#features" },
 ];
 
 export const HeroHeader = () => {
@@ -93,17 +92,13 @@ export const HeroHeader = () => {
                   asChild
                   variant="outline"
                   size="sm"
-                  className={cn("hover:bg-white/40", isScrolled && "lg:hidden")}
+                  className="hover:bg-white/40"
                 >
                   <Link href="./sign-in">
                     <span className="text-black text-2xl">Sign In</span>
                   </Link>
                 </Button>
-                <Button
-                  asChild
-                  size="sm"
-                  className={cn(isScrolled && "lg:hidden")}
-                >
+                <Button asChild size="sm">
                   <Link href="./sign-up">
                     <span className="text-white text-2xl hover:text-white/50">
                       Sign Up

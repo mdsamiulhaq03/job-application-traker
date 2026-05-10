@@ -31,7 +31,7 @@ export default function AnimationPage() {
         }}
       />
 
-      <main className="relative min-h-screen overflow-hidden">
+      <div className="relative min-h-screen overflow-hidden">
         {/* Background UnicornStudio layer */}
         <div
           className="absolute inset-0 z-0"
@@ -101,7 +101,7 @@ export default function AnimationPage() {
             display: block;
           }
         `}</style>
-      </main>
+      </div>
       <Features />
     </>
   );
